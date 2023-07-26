@@ -1,5 +1,4 @@
-
-![Gurdeepp Bawa](https://github.com/newswala/Gurdeeppbawa/assets/140602639/550e83c1-9429-45a4-843b-4944c5e6a421)
+``
 Welcome to the Gurdeepp Bawa wiki!
 <html>
 <body>
